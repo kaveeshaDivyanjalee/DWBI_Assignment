@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "Ecommerce_Cube", "Ecommerce_Cube.dwproj", "{03AA1561-1DE6-247D-A640-73ACE6FD80F5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{03AA1561-1DE6-247D-A640-73ACE6FD80F5}.Development|Default.ActiveCfg = Development
+		{03AA1561-1DE6-247D-A640-73ACE6FD80F5}.Development|Default.Build.0 = Development
+		{03AA1561-1DE6-247D-A640-73ACE6FD80F5}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {342D4648-6A8D-41A4-BC97-5A508BEE7FAD}
+	EndGlobalSection
+EndGlobal

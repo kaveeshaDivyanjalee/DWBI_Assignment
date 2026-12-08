@@ -1,0 +1,16 @@
+# Visual Studio / SSAS build and user files
+**/.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.dbmdl
+
+# Large binary files (upload to GitHub Releases instead)
+*.bak
+*.pbix
+
+# OS / Temp files
+Thumbs.db
+.DS_Store
+~$*
